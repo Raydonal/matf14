@@ -182,11 +182,9 @@ cronograma <- tribble(
     "[Aula](Aulas2026/MATF14-27.html) · [Cap. 4](Livro/modelos-continuos.html)",
   "07/12", "28", "Distribuição Normal",
     "[Aula](Aulas2026/MATF14-28.html) · [Cap. 4](Livro/modelos-continuos.html) · [Lista 12](Listas2026/Lista12.pdf)",
-  "09/12", "29", "Aula de exercícios: Unidade 4",
-    "[Aula](Aulas2026/MATF14-29.html)",
-  "14/12", "30", "Revisão geral pré-Prova 3",
-    "[Aula](Aulas2026/MATF14-30.html) · [Formulário](Livro/formulario.html)",
-  "**16/12**", "—", "**Prova 3** (Unidade 4) — último dia letivo", "[Simulado — Lista 14](Listas2026/Lista14.pdf)"
+  "09/12", "29", "Aula de exercícios: Unidade 4", "[Aula](Aulas2026/MATF14-29.html)",
+  "14/12", "30", "**Prova 3** (Unidade 4) ", "[Formulário](Livro/formulario.html) . [Simulado — Lista 14](Listas2026/Lista14.pdf) . [Aula](Aulas2026/MATF14-30.html)",
+  "**16/12**", "31", "Prova Segunda chamada - Inclui todo o material do curso",  ""
 )
 
 cronograma %>%
